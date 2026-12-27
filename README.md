@@ -4,7 +4,7 @@
 
 This application presents a developer portfolio and gives its owner a private dashboard for maintaining projects and reading inquiries. Visitors can explore the portfolio and send a message without an account. A project saved in the dashboard appears on the public page when it is next loaded.
 
-**Demonstration video** — Link pending
+**Demonstration video** — https://drive.google.com/file/d/10rjpdj9VnvD5_WjlMq1i04TYTjpaV2TF/view?usp=sharing
 
 ## Objectives
 
